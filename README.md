@@ -9,6 +9,15 @@
 
 - ⚡ Fun fact: I taught myself BASIC when I was 9 years old (with the command listbook called "BASIC Reference Manual", no internet back then). I guess **developing software was my fate.**
 
+## Selected projects
+
+| Project | What you can try |
+| --- | --- |
+| [Abrupt change detection](https://github.com/diegomendez40/GlobalAbruptChangeDetection/blob/356f730a6419e7db1ad7a7acba0a3d1e86cdbca3/README.md#results) | Compare response times and false alarms across three thresholds. At 1.0, the detector caught 40 of 40 synthetic mean shifts across 20 seeds. |
+| [Asyncio agents](https://github.com/diegomendez40/FlamencoWitchesAgents/blob/95e5f5980a4df689cdbdef67a2d3494af348f6e3/README.md#try-it) | Run two agents that exchange messages and filter greetings. The seeded example prints `hello sun` and drains both queues on shutdown. |
+| [Static site generator](https://github.com/diegomendez40/StaticSiteGenerator/blob/ccd1ce8294618bf898cd280fef044f4d1d2cd288/README.md#build-and-preview) | Build a two-page site from Markdown and preview the nested article with its image and code sample. |
+| [Bookbot](https://github.com/diegomendez40/bookbot/blob/fec30bb245840293b92ccc3eb38df64c8f33fe64/README.md) | Pipe a text file into a Unicode letter counter. The eight-word example produces the same totals from a file and standard input. |
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/dmendez40" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dmendez40" height="30" width="40" /></a>
